@@ -16,6 +16,14 @@
 
 <p align="center"><sub>Qwen4-35B-A3B: 30 layers with SSM and 32 heads in each. Every square is a head, from the one that forgets first to the one that keeps longest.</sub></p>
 
+<a id="about-the-method"></a>
+
+## About the method: exploratory experimentation
+
+The studies and tests in this repository are done by *exploratory experimentation*: they start from an initial concept, not from ready-made theory, and follow what the experiments show. You cannot reach a completely new place with a manual that already tells you what the road is like and how it works.
+
+So you will find fanciful names and analogies inside scientific parts, sometimes for things that already have a technical name. Here, for example, the *trail* of a head is the half-life of its state, in tokens. The name shows how the idea was explored. What supports each result is the measurements, controls and limits written next to it.
+
 ## What you can see
 
 - **Every head, by layer:** in colours, with the middle and the longest of each layer.
